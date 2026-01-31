@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MovieRegister/MovieRegister.csproj" />
+  <Project Path="MovieRegisterTest/MovieRegisterTest.csproj" />
+</Solution>
