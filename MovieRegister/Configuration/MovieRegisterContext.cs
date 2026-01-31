@@ -8,7 +8,8 @@ namespace MovieRegister.Configuration
         public DbSet<ActorDAO> Actors => Set<ActorDAO>();
         public DbSet<GenreDAO> Genres => Set<GenreDAO>();
         public DbSet<MovieDAO> Movies => Set<MovieDAO>();
-        public DbSet<StaffDAO> staffs => Set<StaffDAO>();
+        public DbSet<StaffDAO> Staffs => Set<StaffDAO>();
+        public DbSet<PersonDAO> Persons => Set<PersonDAO>();
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
